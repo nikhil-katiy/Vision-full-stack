@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Supabase local temporary data
+supabase/.branches/
+supabase/.temp/
